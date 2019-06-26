@@ -9,7 +9,7 @@ Game is a free clone of Arkanoid but my goal is to add "cooperative multiplayer 
 * Multi platform provided by Mono and SFML library
 * Mono Develop IDE 
 * Game should work both on Linux and MS-Windows
-* I want to implement and learn Design Patterns like State Machine, Strategy, Command
+* I want to implement and learn Design Patterns like State Machine, Strategy, Command, Factory
 * I want to use some C# specific techniques
 * I want to add Unit Tests with TDD approach
 
