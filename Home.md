@@ -19,5 +19,7 @@ Game is a free clone of Arkanoid but my goal is to add "cooperative multiplayer 
 
 # Found Issues:
 * I've got a mouse which is being "removed" in a X11 system and attached again. ManyMouse_PEvent library detects remove event but don't handle repeated attach. So temporarly I remove handling XISlaveRemove. 
+Interesting info: http://who-t.blogspot.com/2009/06/xi2-recipies-part-2.html
+
 
 
