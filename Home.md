@@ -8,7 +8,7 @@ Game is a free clone of Arkanoid but my goal is to add "cooperative multiplayer 
 # Technical assumptions
 
 * Multi platform provided by Mono and SFML library
-* Mono Develop IDE is my Environment either on Linux and Windows
+* Mono Develop IDE (https://www.monodevelop.com) is my Environment either on Linux and Windows
 * Game should work both on Linux and MS-Windows
 * Two machines multiplayer will be release using RestAPI
 
