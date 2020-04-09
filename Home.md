@@ -23,8 +23,8 @@ Interesting info: http://who-t.blogspot.com/2009/06/xi2-recipies-part-2.html
 
 # Resources:
 
-* Backgrounds:
-https://opengameart.org/content/color-background-pack-1
-https://opengameart.org/content/color-background-pack-2
+Backgrounds:
+* https://opengameart.org/content/color-background-pack-1
+* https://opengameart.org/content/color-background-pack-2
 
 
